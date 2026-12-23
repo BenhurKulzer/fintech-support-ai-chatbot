@@ -1,0 +1,13 @@
+{
+  "name": "micro-capstone-fintech-openrouter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=25" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/chatbot.ts",
+    "test": "node --test tests/*.test.ts",
+    "evaluate": "node --env-file-if-exists=.env src/evaluate.ts",
+    "env:setup": "node -e \"require('node:fs').copyFileSync('.env.example', '.env', require('node:fs').constants.COPYFILE_EXCL)\""
+  }
+}
